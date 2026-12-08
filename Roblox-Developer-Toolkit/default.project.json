@@ -1,0 +1,32 @@
+{
+  "name": "Roblox-Developer-Toolkit",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "Toolkit": {
+        "$className": "Folder",
+        "Shared": {
+          "$path": "src/Shared"
+        }
+      }
+    },
+    "ServerScriptService": {
+      "Toolkit": {
+        "$className": "Folder",
+        "Server": {
+          "$path": "src/Server"
+        }
+      }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "ToolkitClient": {
+          "$className": "Folder",
+          "Client": {
+            "$path": "src/Client"
+          }
+        }
+      }
+    }
+  }
+}
